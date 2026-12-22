@@ -1,4 +1,4 @@
-const children = ["Johnathan", "Matthew", "Andrew"];
+const children = ["Johnathan", "Matthew", "Peter"];
 const elements = Object.fromEntries(
   ["current", "message", "names", "complete", "undo", "refresh", "status"].map(id => [id, document.getElementById(id)])
 );
